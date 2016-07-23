@@ -7,7 +7,7 @@
 * allow multiple users
  * registration
  * forgot password
-
+* minify css & js
 
 ## future plans
 * public vs private notes
