@@ -1,1 +1,1 @@
-[Product Backlog](https://github.com/bobzurad/NoteFire/wiki/backlog)
+[Product Backlog](https://github.com/bobzurad/NoteFire/wiki/Product-Backlog)
