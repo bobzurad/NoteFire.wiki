@@ -7,6 +7,7 @@
 * minify css & js
 
 ## future plans
+* search notes
 * public vs private notes
 * share a note: public link to note
  * does not require authentication
