@@ -11,4 +11,5 @@
 * public vs private notes
 * share a note: public link to note
  * does not require authentication
+* gravatar integration
 
