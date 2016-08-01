@@ -12,4 +12,4 @@
 * share a note: public link to note
  * does not require authentication to view shared/public note
 * gravatar integration
-* default search by last modified date
+* default sort by last modified date
