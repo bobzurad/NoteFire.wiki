@@ -6,10 +6,10 @@
 * store notes encrypted
 * minify css & js
 
-## future plans
+## future plans (in no particular order)
 * search notes
 * public vs private notes
 * share a note: public link to note
  * does not require authentication
 * gravatar integration
-
+* default search by last modified date
