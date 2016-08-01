@@ -10,6 +10,6 @@
 * search notes
 * public vs private notes
 * share a note: public link to note
- * does not require authentication
+ * does not require authentication to view shared/public note
 * gravatar integration
 * default search by last modified date
