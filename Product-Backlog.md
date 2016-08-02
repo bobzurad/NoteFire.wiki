@@ -18,3 +18,4 @@
  * Twitter
  * Google
  * GitHub
+* verify account email
