@@ -19,3 +19,4 @@
  * Google
  * GitHub
 * verify account email
+* "loading notes" spinner on home page
