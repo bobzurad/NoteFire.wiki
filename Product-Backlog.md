@@ -1,8 +1,4 @@
 ## features/changes needed before release
-* authentication
-* allow multiple users
- * registration
- * forgot password
 * store notes encrypted
 * minify css & js
 
