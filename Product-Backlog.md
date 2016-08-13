@@ -1,4 +1,5 @@
 ## features/changes needed before release
+* integrate TinyMCE
 * store notes encrypted
 * put spinners on buttons that POST
 * minify css & js
