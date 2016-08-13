@@ -1,6 +1,5 @@
 ## features/changes needed before release
 * store notes encrypted
-* warn users that they're on public notes
 * put spinners on buttons that POST
 * minify css & js
 
