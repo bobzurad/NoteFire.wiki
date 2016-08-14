@@ -1,4 +1,7 @@
 ## features/changes needed before release
+* render HTML on view page
+* strip HTML on cards (home page)
+* disable File -> New Document on TinyMCE
 * store notes encrypted
 * add dateUpdated property to notes
 * minify css & js
