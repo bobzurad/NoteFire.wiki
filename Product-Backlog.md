@@ -1,5 +1,4 @@
 ## features/changes needed before release
-* strip HTML on cards (home page)
 * store notes encrypted
 * add dateUpdated property to notes
 * minify css & js
