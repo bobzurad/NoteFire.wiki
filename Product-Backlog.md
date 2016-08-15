@@ -5,6 +5,8 @@
 
 ## future plans (in no particular order)
 * search notes
+* tag notes
+* attach images (must research this first. allowed by Firebase Storage?)
 * share a note: public link to note
  * does not require authentication to view shared/public note
 * gravatar integration
