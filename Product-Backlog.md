@@ -5,7 +5,7 @@
 * minify css & js
 
 ## tech debt
-* getNotes() query only the first 300 characters of each note from Firebase, not the entire body of each note
+* getNotes() should query only the first 300 characters of each note from Firebase, not the entire body of each note
 
 ## future plans (in no particular order)
 * search notes
