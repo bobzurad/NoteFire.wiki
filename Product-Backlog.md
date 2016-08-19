@@ -1,5 +1,7 @@
 ## features/changes needed before release
 * store notes encrypted
+* privacy policy 
+ * also explains that notes are encrypted and can't be read on the server
 * add dateUpdated property to notes
 * minify css & js
 
