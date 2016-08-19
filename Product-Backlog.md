@@ -1,5 +1,4 @@
 ## features/changes needed before release
-* bug: text pasted into the edit box doesn't save
 * store notes encrypted
 * add dateUpdated property to notes
 * minify css & js
