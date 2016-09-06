@@ -4,13 +4,11 @@
 * add dateUpdated property to notes
 * minify css & js
 
-##bugs
-* clicking a URL when viewing an note does not open the link
-
 ## tech debt
 * getNotes() should query only the first 300 characters of each note from Firebase, not the entire body of each note
 
 ## future plans (in no particular order)
+* tinymce textarea height expands with browser window
 * search notes
 * tag notes
 * attach images (must research this first. allowed by Firebase Storage?)
