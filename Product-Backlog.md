@@ -2,7 +2,6 @@
 * privacy policy 
  * also explains that notes are encrypted and can't be read on the server
 * add dateUpdated property to notes
-* minify css & js
 
 ## tech debt
 * getNotes() should query only the first 300 characters of each note from Firebase, not the entire body of each note
