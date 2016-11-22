@@ -11,7 +11,6 @@
 * share a note: public link to note
  * does not require authentication to view shared/public note
 * gravatar integration
-* default sort by last modified date
 * OAuth providers
  * Facebook
  * Twitter
